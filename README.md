@@ -11,7 +11,13 @@ Hand off direct Chrome downloads to Internet Download Manager running in Wine. C
    "/Applications/Wine Devel.app/Contents/Resources/wine/bin/wine" "$HOME/Downloads/idm-installer.exe"
    ```
 
-   Follow the installer prompts, then start IDM in Wine.
+3. Follow the installer prompts. If you used IDM's default installation folder and Wine's default prefix, launch IDM from Terminal with:
+
+   ```bash
+   WINEPREFIX="$HOME/.wine" "/Applications/Wine Devel.app/Contents/Resources/wine/bin/wine" 'C:\Program Files (x86)\Internet Download Manager\IDMan.exe'
+   ```
+
+   If you chose a different Wine prefix or IDM installation folder, use those paths in the command.
 
 ## Install the extension
 
