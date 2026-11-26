@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Chrome to IDM</title>
+<style>
+body { font: 14px system-ui; width: 300px; margin: 16px; }
+select, button { box-sizing: border-box; width: 100%; padding: 7px; margin-top: 8px; }
+#status { overflow-wrap: anywhere; }
+</style>
+<p><label><input type="checkbox" id="automatic"> Automatically send new downloads to IDM</label></p>
+<label for="downloads">Active Chrome download</label>
+<select id="downloads"></select>
+<button id="send" disabled>Send to IDM</button>
+<button id="cancel" hidden>IDM started · Cancel in Chrome</button>
+<p id="status" role="status"></p>
+<script src="popup.js"></script>
+</html>

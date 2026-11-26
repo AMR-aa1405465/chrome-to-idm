@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Chrome to IDM",
+  "version": "1.2",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxs8AdzYiJf7yglQFMkrg31ZHJgANBCYZfgnyiqVuhnX80YJ4X2Hx8aMq5V5zczKIDZNMhGqOeMAWmwNSgmF0FuGp3GfpwYzsyL/3htFneeNHQxFrGhbVEfQobrgFdaMCHpP2DafUl+UwjuPpwuTs1u164yBDt8WIWlILQLf1zk1GJk0QObM023IE9qfC7CG3xOBN+QdLdcSaypie8MdYrJHD5UzfyKy9oyObAMudnaDxP6WioOJBak5yXBA9kWslDJNgOq//xa1IBaDkFj77dFdpgFAW4D81lPzNdbCKNHvnEcFZkE8ahiwudokCwKDL6gsMU9GpU+6HwYyZTZa1uwIDAQAB",
+  "permissions": [
+    "downloads",
+    "nativeMessaging",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  }
+}
