@@ -5,7 +5,13 @@ Hand off direct Chrome downloads to Internet Download Manager running in Wine. C
 ## Install Wine and IDM
 
 1. Open the [Wine macOS releases](https://github.com/Gcenx/macOS_Wine_builds/releases). Under **Assets**, download the `wine-devel-…-osx64.tar.xz` package, extract it, and move **Wine Devel.app** to **Applications**.
-2. Download the Windows `.exe` installer from the [official IDM download page](https://www.internetdownloadmanager.com/download.html). Open the installer with **Wine Devel** and follow the setup. Then start IDM in Wine.
+2. Download the Windows `.exe` from the [official IDM download page](https://www.internetdownloadmanager.com/download.html). In Downloads, rename it to `idm-installer.exe`, then run this in Terminal:
+
+   ```bash
+   "/Applications/Wine Devel.app/Contents/Resources/wine/bin/wine" "$HOME/Downloads/idm-installer.exe"
+   ```
+
+   Follow the installer prompts, then start IDM in Wine.
 
 ## Install the extension
 
