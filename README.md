@@ -21,7 +21,13 @@ Hand off direct Chrome downloads to Internet Download Manager running in Wine. C
 
 ## Install the extension
 
-1. Download [Chrome-to-IDM-macOS-v1.2.zip](https://github.com/AMR-aa1405465/chrome-to-idm/releases/download/v1.2/Chrome-to-IDM-macOS-v1.2.zip) and extract it. In Terminal, change to the extracted folder and run `./install-bridge.command`. The installer needs Python 3.9+ at `/usr/bin/python3`.
+1. Download [Chrome-to-IDM-macOS-v1.2.zip](https://github.com/AMR-aa1405465/chrome-to-idm/releases/download/v1.2/Chrome-to-IDM-macOS-v1.2.zip) and extract it in **Downloads**. Open Terminal and run:
+
+   ```bash
+   cd "$HOME/Downloads/Chrome-to-IDM" && ./install-bridge.command
+   ```
+
+   The installer needs Python 3.9+ at `/usr/bin/python3`.
 2. In Chrome, open `chrome://extensions`, enable **Developer mode**, click **Load unpacked**, and select the extracted `extension` folder.
 3. Click a direct download link. Use the extension popup to toggle automatic handoff. Chrome keeps downloading if IDM progress cannot be confirmed.
 
